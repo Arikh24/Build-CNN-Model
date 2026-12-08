@@ -77,13 +77,6 @@ The script downloads CIFAR-10 automatically on the first run.
 
 A model like this typically reaches about 68–72% test accuracy after 10 epochs. This is a general expectation, not a measured result, so replace it with your own numbers:
 
-| Metric | Value |
-|---|---|
-| Test accuracy | _your result_ |
-| Test loss | _your result_ |
-
-Add your accuracy and loss plots here, for example `![Training curves](images/curves.png)`.
-
 ## Notes and Limitations
 
 - The test set doubles as the validation set. For a stricter evaluation, split a separate validation set from the training data.
